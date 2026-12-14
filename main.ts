@@ -2,6 +2,7 @@
 // make.fun bounty: u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
 // Fill-in template locking angle, lens, light, background and style
 // as slots, plus one filled example that mirrors the template exactly.
+// Swap only the slot values; keep every other word fixed for a series.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
